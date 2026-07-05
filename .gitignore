@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.claude/
+build_notebooks.py
+.DS_Store
